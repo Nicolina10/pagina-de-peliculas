@@ -6,6 +6,7 @@
 
     <app-movie-card
       *ngFor="let movie of movies"
+      [id]="movie.id"
       [title]="movie.title"
       [year]="movie.year"
       [rating]="movie.rating"

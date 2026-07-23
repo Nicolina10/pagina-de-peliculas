@@ -17,4 +17,10 @@ export class MovieService {
     );
   }
 
+  getMovieById(id: number) {
+    return this.http.get<any>(
+      `${this.apiUrl}/movie/${id}?api_key=${this.apiKey}&language=es-ES`
+    );
+  }
+
 }
