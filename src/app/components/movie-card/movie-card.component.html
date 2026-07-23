@@ -1,0 +1,39 @@
+<div class="movie-card">
+
+  <img
+    [src]="image"
+    [alt]="title">
+
+  <div class="overlay">
+
+    <div class="top">
+
+      <span class="rating">
+        ⭐ {{rating}}
+      </span>
+
+      <button class="favorite">
+        ❤
+      </button>
+
+    </div>
+
+    <div class="bottom">
+
+      <h3>{{title}}</h3>
+
+      <p>{{genre}}</p>
+
+      <span>{{year}}</span>
+
+      <button class="details">
+
+        ▶ Ver detalles
+
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

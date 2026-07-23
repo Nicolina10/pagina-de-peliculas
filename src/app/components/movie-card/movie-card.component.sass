@@ -1,0 +1,104 @@
+.movie-card
+
+  position: relative
+  width: 270px
+  height: 390px
+  border-radius: 18px
+  overflow: hidden
+  cursor: pointer
+  transition: .4s
+  background: #111827
+
+.movie-card img
+
+  width: 100%
+  height: 100%
+  object-fit: cover
+  transition: .5s
+
+.overlay
+
+  position: absolute
+  inset: 0
+  display: flex
+  flex-direction: column
+  justify-content: space-between
+  padding: 20px
+  background: linear-gradient(to top, rgba(2,6,23,.96), rgba(2,6,23,.15))
+  opacity: 0
+  transition: .4s
+
+.top
+
+  display: flex
+  justify-content: space-between
+  align-items: center
+
+.rating
+
+  background: rgba(124,58,237,.85)
+  padding: 8px 12px
+  border-radius: 30px
+
+.favorite
+
+  width: 40px
+  height: 40px
+  border-radius: 50%
+  border: none
+  cursor: pointer
+  background: rgba(255,255,255,.15)
+  color: white
+  font-size: 18px
+  transition: .3s
+
+.favorite:hover
+
+  background: #ec4899
+
+.bottom
+
+  transform: translateY(50px)
+  transition: .4s
+
+h3
+
+  margin: 15px 0 8px
+  font-size: 24px
+
+p
+
+  color: #d1d5db
+
+span
+
+  color: #94a3b8
+
+.details
+
+  margin-top: 18px
+  width: 100%
+  border: none
+  padding: 12px
+  border-radius: 10px
+  cursor: pointer
+  background: linear-gradient(135deg,#7c3aed,#3b82f6)
+  color: white
+  font-size: 16px
+
+.movie-card:hover
+
+  transform: translateY(-10px) scale(1.03)
+  box-shadow: 0 20px 45px rgba(124,58,237,.45)
+
+.movie-card:hover img
+
+  transform: scale(1.12)
+
+.movie-card:hover .overlay
+
+  opacity: 1
+
+.movie-card:hover .bottom
+
+  transform: translateY(0)

@@ -1,0 +1,18 @@
+<section class="carousel">
+
+  <h2>{{ title }}</h2>
+
+  <div class="movies">
+
+    <app-movie-card
+      *ngFor="let movie of movies"
+      [title]="movie.title"
+      [year]="movie.year"
+      [rating]="movie.rating"
+      [genre]="movie.genre"
+      [image]="movie.image">
+    </app-movie-card>
+
+  </div>
+
+</section>

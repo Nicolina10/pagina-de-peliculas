@@ -1,0 +1,39 @@
+<section class="banner">
+
+  <div
+    class="background"
+    [style.background-image]="'url(' + movie.backdrop + ')'">
+  </div>
+
+  <div class="overlay">
+
+    <div class="content">
+
+      <h1>{{ movie.title }}</h1>
+
+      <div class="movie-info">
+
+        <span class="rating">
+          ⭐ {{ movie.rating | number:'1.1-1' }}
+        </span>
+
+        <span class="year">
+          📅 {{ movie.year }}
+        </span>
+
+      </div>
+
+      <p class="description">
+        {{ movie.overview }}
+      </p>
+
+      <div class="buttons">
+        <button class="play">▶ Ver ahora</button>
+        <button class="info">ℹ Más información</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
