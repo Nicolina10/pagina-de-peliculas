@@ -1,1 +1,37 @@
-<p>search works!</p>
+<div class="search-container">
+
+  <span class="search-icon">🔍</span>
+
+  <input
+    type="text"
+    placeholder="Buscar películas o series..."
+    [(ngModel)]="query"
+    (input)="searchMovies()">
+
+  <div
+    class="results"
+    *ngIf="results.length">
+
+    <div
+      class="result"
+      *ngFor="let movie of results"
+      (click)="goTo(movie)">
+
+      <img [src]="movie.image">
+
+      <div>
+
+        <h4>{{ movie.title }}</h4>
+
+        <small>
+          {{ movie.year }}
+          • {{ movie.mediaType === 'movie' ? '🎬 Película' : '📺 Serie' }}
+        </small>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

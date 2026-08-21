@@ -1,0 +1,31 @@
+:host
+  display: block
+  position: relative
+  min-height: 100vh
+  background: #0a0f24
+  color: white
+  overflow-x: hidden
+
+:host::before
+  content: ''
+  position: fixed
+  inset: 0
+  z-index: 0
+  background: radial-gradient(circle at 20% 15%, rgba(124, 58, 237, .3), transparent 45%), radial-gradient(circle at 80% 45%, rgba(59, 130, 246, .2), transparent 50%), radial-gradient(circle at 45% 85%, rgba(236, 72, 153, .16), transparent 50%)
+  background-size: 200% 200%
+  animation: auroraMove 16s ease-in-out infinite
+  pointer-events: none
+
+.home-content
+  position: relative
+  z-index: 1
+  width: 100%
+  min-height: 100vh
+
+@keyframes auroraMove
+  0%
+    background-position: 0% 0%
+  50%
+    background-position: 100% 100%
+  100%
+    background-position: 0% 0%

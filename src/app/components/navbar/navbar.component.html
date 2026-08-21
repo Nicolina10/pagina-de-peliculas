@@ -1,30 +1,106 @@
 <nav class="navbar">
 
+  <!-- LOGO -->
   <div class="logo">
 
     <span class="logo-icon">🎬</span>
 
-    <span class="logo-text">MovieFlix</span>
+    <span class="logo-text">
+      MovieFlix
+    </span>
 
   </div>
 
+  <!-- MENÚ -->
   <ul class="menu">
+  <li><a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Inicio</a></li>
+  <li><a routerLink="/movies" routerLinkActive="active">Películas</a></li>
+  <li><a routerLink="/series" routerLinkActive="active">Series</a></li>
+  <li><a routerLink="/favorites" routerLinkActive="active">Favoritos</a></li>
+</ul>
 
-    <li><a href="#">Inicio</a></li>
-
-    <li><a href="#">Películas</a></li>
-
-    <li><a href="#">Series</a></li>
-
-    <li><a href="#">Favoritos</a></li>
-
-  </ul>
-
+  <!-- ACCIONES -->
   <div class="actions">
 
-    <button class="search-btn">
-      🔍
-    </button>
+    <app-search></app-search>
+
+    <!-- PERFIL -->
+    <div class="profile-container">
+
+      <button
+        class="current-profile"
+        (click)="toggleProfileMenu()">
+
+        <span class="profile-avatar">
+
+          {{
+            profile === 'Mamá'
+              ? '👩'
+              : profile === 'Papá'
+              ? '👨'
+              : '👦'
+          }}
+
+        </span>
+        <span class="profile-name">
+          {{ profile }}
+        </span>
+
+        <span class="profile-arrow">
+          ▼
+        </span>
+
+      </button>
+
+      <!-- MENU DE PERFILES -->
+      <div
+        class="profile-menu"
+        *ngIf="showProfileMenu">
+
+        <p class="menu-title">
+          Cambiar perfil
+        </p>
+
+        <button
+          *ngIf="profile !== 'Mamá'"
+          (click)="changeProfile('Mamá')">
+
+          👩
+          <span>Mamá</span>
+
+        </button>
+
+        <button
+          *ngIf="profile !== 'Papá'"
+          (click)="changeProfile('Papá')">
+
+          👨
+          <span>Papá</span>
+
+        </button>
+
+        <button
+          *ngIf="profile !== 'Hijo'"
+          (click)="changeProfile('Hijo')">
+
+          👦
+          <span>Hijo</span>
+
+        </button>
+        <div class="menu-divider"></div>
+
+        <button
+          class="logout-option"
+          (click)="logout()">
+
+          🚪
+          <span>Cerrar sesión</span>
+
+        </button>
+
+      </div>
+
+    </div>
 
   </div>
 
