@@ -1,0 +1,95 @@
+<div class="profiles-page">
+
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="profiles-header">
+    <div class="logo">
+      <span class="logo-icon">🎬</span>
+      <span class="logo-text">MovieFlix</span>
+    </div>
+  </header>
+
+  <main class="profiles-content">
+    <p class="welcome">
+      Bienvenido a MovieFlix
+    </p>
+    <h1>
+      ¿Quién está viendo?
+    </h1>
+    <p class="subtitle">
+      Selecciona un perfil para continuar
+    </p>
+
+    <div class="profiles">
+
+      <!-- MAMÁ -->
+      <div
+        class="profile-card mama-card"
+        (click)="selectProfile('Mamá')">
+
+        <div class="profile-avatar mama">
+          <span>👩</span>
+        </div>
+        <div class="profile-info">
+          <h2>Mamá</h2>
+          <p>
+            Romance · Comedia · Drama
+          </p>
+          <span class="enter">
+            Entrar
+            <span>→</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- PAPÁ -->
+      <div
+        class="profile-card papa-card"
+        (click)="selectProfile('Papá')">
+        <div class="profile-avatar papa">
+          <span>👨</span>
+        </div>
+        <div class="profile-info">
+          <h2>Papá</h2>
+          <p>
+            Acción · Terror · Comedia
+          </p>
+          <span class="enter">
+            Entrar
+            <span>→</span>
+          </span>
+        </div>
+      </div>
+
+
+      <!-- HIJO -->
+      <div
+        class="profile-card hijo-card"
+        (click)="selectProfile('Hijo')">
+
+        <div class="profile-avatar hijo">
+          <span>👦</span>
+        </div>
+        <div class="profile-info">
+          <h2>Hijo</h2>
+          <p>
+            Animación · Familia
+          </p>
+          <span class="enter">
+            Entrar
+            <span>→</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="profiles-footer">
+    <span>MovieFlix</span>
+    <span>•</span>
+    <span>Tu entretenimiento, tu perfil</span>
+  </footer>
+
+</div>
