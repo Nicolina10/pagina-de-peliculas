@@ -1,0 +1,66 @@
+<app-navbar></app-navbar>
+
+<div class="movies-page">
+
+  <h1>🎬 Películas</h1>
+
+  <div *ngIf="profile === 'Hijo'">
+
+    <app-movie-carousel
+      [title]="'Animación'"
+      [icon]="'sparkles'"
+      [movies]="animationMovies">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Familia'"
+      [icon]="'users'"
+      [movies]="familyMovies">
+    </app-movie-carousel>
+
+  </div>
+
+  <div *ngIf="profile === 'Mamá'">
+
+    <app-movie-carousel
+      [title]="'Comedia'"
+      [icon]="'laugh'"
+      [movies]="comedyMovies">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Romance'"
+      [icon]="'heart'"
+      [movies]="romanceMovies">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Drama'"
+      [icon]="'drama'"
+      [movies]="dramaMovies">
+    </app-movie-carousel>
+
+  </div>
+
+  <div *ngIf="profile === 'Papá'">
+
+    <app-movie-carousel
+      [title]="'Acción'"
+      [icon]="'zap'"
+      [movies]="actionMovies">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Terror'"
+      [icon]="'ghost'"
+      [movies]="horrorMovies">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Comedia'"
+      [icon]="'laugh'"
+      [movies]="comedyMovies">
+    </app-movie-carousel>
+
+  </div>
+</div>

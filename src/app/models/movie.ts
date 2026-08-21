@@ -5,7 +5,7 @@ export interface Movie {
   rating: number;
   genre: string;
   image: string;
-
   overview?: string;
   backdrop?: string;
+  mediaType?: string;
 }
