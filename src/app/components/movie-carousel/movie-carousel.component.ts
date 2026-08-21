@@ -9,7 +9,7 @@ import { Movie } from 'src/app/models/movie';
 export class MovieCarouselComponent {
 
   @Input() title = '';
-
+  @Input() icon: string = '';
   @Input() movies: any[] = [];
 
 }

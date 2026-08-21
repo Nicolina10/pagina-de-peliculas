@@ -1,16 +1,32 @@
 .carousel
+  width: 100%
+  box-sizing: border-box
   padding: 40px 60px
+
+.carousel-header
+  display: flex
+  align-items: center
+  gap: 12px
+  margin: 0 0 20px
+
+.carousel-icon
+  color: #a78bfa
+  flex-shrink: 0
 
 h2
   color: white
-  margin-bottom: 20px
+  margin: 0
   font-size: 30px
 
 .movies
   display: flex
   gap: 20px
+  width: 100%
   overflow-x: auto
+  overflow-y: hidden
   scroll-behavior: smooth
+  padding-bottom: 10px
+  box-sizing: border-box
 
 .movies::-webkit-scrollbar
   display: none

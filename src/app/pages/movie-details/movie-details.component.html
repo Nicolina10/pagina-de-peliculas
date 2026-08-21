@@ -22,9 +22,7 @@
           <div class="stats">
 
             <span>⭐ {{ movie.vote_average | number:'1.1-1' }}</span>
-
             <span>📅 {{ movie.release_date | date:'yyyy' }}</span>
-
             <span>⏱ {{ movie.runtime }} min</span>
 
           </div>
@@ -34,6 +32,48 @@
             {{ movie.overview }}
 
           </p>
+          <button
+            *ngIf="videoId"
+            class="trailer-btn"
+            (click)="openTrailer()">
+
+            ▶ Ver tráiler
+
+          </button>
+
+          <p
+            *ngIf="!videoId"
+            class="no-trailer">
+
+            {{ isSeries
+                ? '📺 No hay tráiler disponible para esta serie.'
+                : '🎬 No hay tráiler disponible para esta película.' }}
+
+          </p>
+          <div
+            class="trailer-modal"
+            *ngIf="showTrailer">
+
+            <div class="trailer-content">
+
+              <button
+                class="close"
+                (click)="closeTrailer()">
+
+                ✕
+
+              </button>
+
+              <iframe
+                [src]="trailerUrl"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+
+              </iframe>
+
+            </div>
+
+          </div>
 
         </div>
 
