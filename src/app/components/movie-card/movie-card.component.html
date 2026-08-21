@@ -1,39 +1,32 @@
-<div class="movie-card">
+<div class="movie-card" appMoviePreview>
+
+  <h3 class="card-title">{{movie.title}}</h3>
 
   <img
-    [src]="image"
-    [alt]="title">
+    [src]="movie.image"
+    [alt]="movie.title">
+
+  <button
+    class="favorite"
+    (click)="toggleFavorite()">
+    {{ isFavorite() ? '❤️' : '🤍' }}
+  </button>
 
   <div class="overlay">
 
-    <div class="top">
-
-      <span class="rating">
-        ⭐ {{rating}}
-      </span>
-
-      <button class="favorite">
-        ❤
-      </button>
-
-    </div>
-
     <div class="bottom">
-
-      <h3>{{title}}</h3>
-
+      <h3>{{movie.title}}</h3>
       <p>{{genre}}</p>
-
-      <span>{{year}}</span>
+      <div class="meta">
+        <span class="year">{{movie.year}}</span>
+        <span class="rating">⭐ {{ movie.rating }}</span>
+      </div>
 
       <button
         class="details"
         (click)="goToDetails()">
-
         ▶ Ver detalles
-
       </button>
-
     </div>
 
   </div>
