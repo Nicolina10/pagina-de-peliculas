@@ -1,1 +1,25 @@
-<p>favorites works!</p>
+<app-navbar></app-navbar>
+
+<div class="favorites-page">
+
+  <h1>❤️ Mis Favoritos</h1>
+
+  <app-movie-carousel
+    *ngIf="favorites.length > 0"
+    [title]="'Tus películas y series favoritas'"
+    [movies]="favorites">
+  </app-movie-carousel>
+
+  <div
+    class="empty"
+    *ngIf="favorites.length === 0">
+
+    <h2>No tienes favoritos todavía 😢</h2>
+
+    <p>
+      Agrega películas o series presionando el corazón.
+    </p>
+
+  </div>
+
+</div>
