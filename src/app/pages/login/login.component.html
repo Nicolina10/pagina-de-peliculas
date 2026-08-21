@@ -1,0 +1,45 @@
+<div class="login-page">
+
+  <div class="login-card">
+
+    <h1>🎬 MovieFlix</h1>
+
+    <h2>Iniciar sesión</h2>
+
+    <p>
+      Disfruta tus películas y series favoritas
+    </p>
+
+    <form (ngSubmit)="login()">
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Correo electrónico"
+        [(ngModel)]="email"
+        required>
+
+      <input
+        type="password"
+        name="password"
+        placeholder="Contraseña"
+        [(ngModel)]="password"
+        required>
+
+      <button type="submit">
+        Iniciar sesión
+      </button>
+
+    </form>
+
+    <p
+      class="error"
+      *ngIf="errorMessage">
+
+      {{ errorMessage }}
+
+    </p>
+
+  </div>
+
+</div>

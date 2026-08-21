@@ -1,0 +1,71 @@
+<app-navbar></app-navbar>
+
+<div class="series-page">
+
+  <h1>📺 Series</h1>
+
+
+  <!-- PERFIL HIJO -->
+  <div *ngIf="profile === 'Hijo'">
+
+    <app-movie-carousel
+      [title]="'Animación'"
+      [icon]="'sparkles'"
+      [movies]="animationSeries">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Familia'"
+      [icon]="'users'"
+      [movies]="familySeries">
+    </app-movie-carousel>
+
+  </div>
+
+  <!-- PERFIL MAMÁ -->
+  <div *ngIf="profile === 'Mamá'">
+
+    <app-movie-carousel
+      [title]="'Comedia'"
+      [icon]="'laugh'"
+      [movies]="comedySeries">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Romance'"
+      [icon]="'heart'"
+      [movies]="romanceSeries">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Drama'"
+      [icon]="'drama'"
+      [movies]="dramaSeries">
+    </app-movie-carousel>
+
+  </div>
+
+  <!-- PERFIL PAPÁ -->
+  <div *ngIf="profile === 'Papá'">
+
+    <app-movie-carousel
+      [title]="'Acción y aventura'"
+      [icon]="'swords'"
+      [movies]="actionSeries">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Terror'"
+      [icon]="'ghost'"
+      [movies]="horrorSeries">
+    </app-movie-carousel>
+
+    <app-movie-carousel
+      [title]="'Comedia'"
+      [icon]="'laugh'"
+      [movies]="comedySeries">
+    </app-movie-carousel>
+
+  </div>
+
+</div>
